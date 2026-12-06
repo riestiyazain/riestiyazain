@@ -17,7 +17,7 @@ My research focuses on **efficient and reliable machine learning for computation
 ## Research and experience
 
 - **NTNU — PhD candidate** (2024–present): video enhancement for pre-hospital medical services, supervised by [Seyed Ali Amirshahi](https://www.ntnu.edu/employees/s.ali.amirshahi), [Marius Pedersen](https://www.ntnu.edu/employees/marius.pedersen), and [Azeddine Beghdadi](https://www-l2ti.univ-paris13.fr/~beghdadi/).
-- **HTW Berlin — Visiting researcher** (Oct.–Dec. 2026, expected): all-in-one video reconstruction, supervised by [Erik Rodner](https://www.erodner.de/).
+- **HTW Berlin — Visiting researcher** (Oct.–Dec. 2026, expected): all-in-one video reconstruction and complex distortion embedding analysis, supervised by [Erik Rodner](https://www.erodner.de/).
 - **COGNEX — Machine learning researcher** (2024): optical depth-of-field expansion through deep learning and multi-colour illumination.
 - **NTNU — Research and teaching assistant** (2022–2023): hyperspectral acquisition, manuscript image segmentation, colour image processing, and computer graphics.
 - **Gringgo — Machine learning engineer** (2020–2022): recyclable object detection and mobile inference; improved mAP@0.5 IoU from 0.48 to 0.68.
